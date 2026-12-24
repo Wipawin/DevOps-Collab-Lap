@@ -8,4 +8,7 @@ def _name_ == "_main_":
     print(get_welcome_message())
 
 def hello_world():
-    return "Hello, World!"
+    return "Hello, Thailand!"
+
+def display_user():
+    return "John Doe"

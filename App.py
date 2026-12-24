@@ -6,4 +6,4 @@ def get_welcome_message():
 
 def _name_ == "_main_":
     print(get_welcome_message())
-print("This application is designed to facilitate collaboration in DevOps environments.")
+    print("This application is designed to facilitate collaboration in DevOps environments.")

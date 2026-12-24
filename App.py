@@ -2,8 +2,10 @@ APP_NAME = "DevOps Collaboration Lab"
 VERSION = "1.0.0"
 
 def get_welcome_message():
-    return f"Welcome to {APP_NAME} version {VERSION}!"
-
+    return f"Welcome to our team project"
 def _name_ == "_main_":
+    print(f"{APP_NAME} - Version {VERSION}")
     print(get_welcome_message())
-    print("This application is designed to facilitate collaboration in DevOps environments.")
+
+def hello_world():
+    return "Hello, World!"
